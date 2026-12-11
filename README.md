@@ -45,14 +45,6 @@ Outside of client and company work, I run **Rafflesia Bloomworks**, my indie gam
 
 More on [itch.io](https://ayadiyulianto.itch.io).
 
-### Github Statistic
-<p align="left">
-<a href="https://github.com/ayadiyulianto">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayadiyulianto&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayadiyulianto&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
 ### Reach me on
 - 🌐 [ayadiyulianto.my.id](https://ayadiyulianto.my.id)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ayadiyulianto)
